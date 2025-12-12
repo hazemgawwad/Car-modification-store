@@ -1,0 +1,158 @@
+/* Import a modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif; /* ✅ Apply clean font */
+}
+
+.update-product-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.update-product-container h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Form styling */
+.update-product-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.update-product-form label {
+  font-weight: 500;
+  margin-top: 12px;
+  text-align: left;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Input & Select */
+.update-product-form input,
+.update-product-form textarea,
+.update-product-form select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+.update-product-form input:focus,
+.update-product-form textarea:focus,
+.update-product-form select:focus {
+  border: 1px solid #007bff;
+  outline: none;
+}
+
+/* Modern Upload Button */
+.file-upload {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+  border: 1px dashed #007bff;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #007bff;
+  transition: all 0.3s;
+}
+
+.file-upload:hover {
+  background: #e6f0ff;
+}
+
+.file-upload input {
+  opacity: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+/* Submit Button */
+.update-btn {
+  margin-top: 18px;
+  background: #007bff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.update-btn:hover {
+  background: #0056b3;
+}
+
+/* Visibility Toggle */
+.visibility-toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+  font-weight: 500;
+  color: #444;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #003a77;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}

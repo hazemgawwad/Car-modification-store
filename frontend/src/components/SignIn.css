@@ -1,0 +1,115 @@
+.signin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 1rem;
+}
+
+.signin-form-container {
+  width: 100%;
+  max-width: 430px;
+  padding: 2.5rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(25px);
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  color: #dbe2ec;
+  animation: fadeIn 0.6s ease-in-out;
+  margin-top: -100px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.signin-title {
+  text-align: center;
+  color: #0e0e0e;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 2rem;
+}
+
+.form-input {
+  width: 91%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: transparent;
+  color: #0d0d0d;
+  transition: all 0.2s ease;
+}
+
+.form-input::placeholder {
+  color: #333333;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #006bdd;
+  box-shadow: 0 0 4px rgba(0, 107, 221, 0.3);
+}
+
+.submit-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #006bdd;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #0d0e12;
+}
+
+.signup-redirect {
+  text-align: center;
+  margin-top: 2rem;
+  color: #000000;
+}
+
+.signup-link {
+  color: #006bdd;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-link:hover {
+  color: #0d0e12;
+  text-decoration: underline;
+}
+
+.error-message,
+.success-message {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+}
+
+.error-message {
+  color: #fff;
+  background-color: rgba(200, 0, 0, 0.7);
+}
+
+.success-message {
+  color: #fff;
+  background-color: rgba(0, 180, 100, 0.7);
+}

@@ -1,0 +1,243 @@
+.profile-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fa;
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #ffffff;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  padding: 2rem 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 1rem;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: block;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+  background-color: #e1ecf4;
+  color: #0077cc;
+}
+
+
+.sidebar .active {
+  background-color: #e1ecf4;
+  color: #0077cc;
+}
+.sidebar a:hover{
+  background-color: rgb(201, 208, 201);
+}
+
+.profile-content-account {
+  flex: 1;
+  padding: 3rem;
+  background: #f9fbfd;
+}
+
+.profile-content-account h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: #222;
+}
+.account_title{
+  text-align: center;
+  font-size: 40px;
+  color: black;
+}
+.profile-form {
+  display: grid;
+  gap: 1rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.profile-form label {
+  font-weight: 600;
+  color: #292727;
+}
+
+.profile-form input,
+.profile-form textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.profile-form textarea {
+  resize: vertical;
+}
+
+.profile-form button {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.profile-form button:hover {
+  background-color: #005fa3;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
+/* Reuse common layout styles from Profile */
+.profile-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #ffffff;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  padding: 2rem 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 1rem;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: block;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar .active {
+  background-color: #e1ecf4;
+  color: #0077cc;
+}
+
+.profile-content {
+  flex: 1;
+  padding: 3rem;
+  background: #f9fbfd;
+}
+
+.profile-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+/* Table styling */
+.orders-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.orders-table thead {
+  background-color: #f1f5f9;
+}
+
+.orders-table th {
+  text-align: left;
+  padding: 12px 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.orders-table td {
+  background-color: white;
+  padding: 14px 16px;
+  
+  
+  color: #444;
+}
+
+.orders-table tr {
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+  margin-bottom: 1rem;
+}
+.profile-section,
+.password-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin:2rem;
+}
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.password-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.change-password-button {
+  padding: 0.5rem 1rem;
+  background: #e91e08;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 22px;
+}
+
+.change-password-button:hover {
+  background-color: #e0e0e0;
+}
+
+.update-button {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.update-button:hover {
+  background-color: #45a049;
+}

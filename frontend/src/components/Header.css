@@ -1,0 +1,378 @@
+/* Header Navigation Bar */
+.top-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #0c0c0c;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border-bottom: rgba(255, 255, 255, 0.185) solid 1px;
+  z-index: 1;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-image {
+  padding-top: 5px;
+  max-height: 60px;
+  width: auto;
+  transform: scale(3.0);
+  margin-top: -5px;
+}
+
+/* Search Bar */
+.search-container {
+  flex: 1;
+  max-width: 400px;
+  margin: 0 20px;
+  position: relative;
+  border: none;
+}
+.seller-home-tab {
+  margin-right: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #feffff;
+  color: rgb(0, 0, 0);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.seller-home-tab:hover {
+  background-color:   #ccc;
+}
+
+
+.search-input {
+  width: 100%;
+  padding: 10px 15px;
+  border: none;
+  background-color: #dbe2ec;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #000f26;
+}
+
+/* User Actions */
+.user-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Common styling for Login, Profile, Logout, Wishlist, and Cart links */
+.sign-in-link,
+.profile-link,
+.logout-button,
+.cart-link,
+.wishlist-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  color: #dbe2ec;
+  gap: 8px;
+  padding: 5px 10px;
+  font-weight: bold;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.logout-button {
+  margin-top: 5px;
+}
+
+.logout-button:hover {
+  background: none;
+}
+
+/* Hover effect for action buttons */
+.sign-in-link:hover .action-text,
+.profile-link:hover .action-text,
+.logout-button:hover .action-text,
+.cart-link:hover .cart-text,
+.wishlist-link:hover .wishlist-text {
+  text-decoration: underline;
+  color: #ccc;
+}
+
+/* Icons for action buttons */
+.action-icon {
+  width: 30px;
+}
+
+/* Font Awesome logout icon styling */
+.logout-button i {
+  font-size: 20px;
+  color: dbe2ec;
+}
+
+/* Cart item count bubble */
+.cart-item-count {
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+/* Wishlist Icon */
+.wishlist-icon {
+  margin-right: 5px;
+}
+
+/* Style for the search dropdown */
+.search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: rgb(255, 255, 255);
+  border: 1px solid #ccc;
+  border-top: none;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  max-height: 250px;
+  overflow-y: auto;
+  z-index: 1000;
+  border-radius: 3px;
+}
+
+/* Individual search result item */
+.search-result-item {
+  display: flex;
+  align-items: center;
+  background-color: #dbe2ec;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-decoration: none;
+  color: #333;
+  transition: background 0.3s ease;
+  font-size: 18px;
+}
+
+.search-result-item:hover {
+  background: #006bdd;
+}
+
+/* Style for product images in search results */
+.search-result-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 7px;
+}
+
+i {
+  color: #dbe2ec;
+}
+
+.user-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transform: translateY(-10px); /* This shifts it upward */
+}
+
+.user-btn:hover {
+  background-color: #f8f8f8;
+}
+
+/* Notification Styles */
+.notifications-container {
+  position: relative;
+  width: auto;
+}
+
+
+.notifications-btn {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  color: #222323;
+  gap: 8px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transform: translateY(-9px);
+  border: none;
+  background: none;
+  cursor: pointer;
+  position: relative;
+  margin-right:-20px ;
+}
+
+
+
+.notifications-btn:hover .notification-text {
+ background-color: #ccc;
+}
+
+.notification-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.notification-count {
+  background-color: rgb(220, 88, 88);
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: -2px;
+}
+.notification-count:hover {
+  background-color: #ccc;
+  
+}
+
+.notifications-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 350px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  margin-top: 8px;
+}
+
+.notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  background-color: #f8f9fa;
+  border-radius: 8px 8px 0 0;
+}
+
+.notifications-header h4 {
+  margin: 0;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.close-notifications {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-notifications:hover {
+  color: #333;
+}
+
+.notifications-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.notification-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  position: relative;
+  transition: background-color 0.2s ease;
+}
+
+.notification-item:hover {
+  background-color: #f8f9fa;
+}
+
+.notification-item:last-child {
+  border-bottom: none;
+}
+
+.notification-item.unread {
+  background-color: #f0f8ff;
+  border-left: 3px solid #007bff;
+}
+
+.notification-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.notification-message {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.notification-time {
+  color: #666;
+  font-size: 12px;
+}
+
+.notification-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 12px;
+}
+
+.mark-read-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.mark-read-btn:hover {
+  background-color: #0056b3;
+}
+
+.notification-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #007bff;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.no-notifications {
+  padding: 24px 16px;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}

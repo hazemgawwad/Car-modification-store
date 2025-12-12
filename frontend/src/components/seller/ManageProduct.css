@@ -1,0 +1,136 @@
+/* 🌐 Page Background and Global Styles */
+body {
+  background: #e1e3ea;
+  color: #333;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* 📦 Container */
+.manage-products-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 60px auto 40px;
+  text-align: center;
+}
+
+/* 📝 Header */
+.manage-products-container h2 {
+  margin-bottom: 20px;
+  color: #111;
+}
+
+/* ℹ️ Info Text */
+.info-text {
+  color: #555;
+  font-size: 16px;
+}
+
+/* ⚠️ Error Text */
+.error-text {
+  color: #d63031;
+  font-weight: bold;
+}
+
+/* 🧱 Product Grid */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* 🃏 Product Card */
+.product-card {
+  flex: 1 1 250px;
+  max-width: 250px;
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* 🖼️ Product Image */
+.product-image {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* 🏷️ Title */
+.product-card h3 {
+  font-size: 16px;
+  color: #006bdd;
+  margin: 6px 0;
+}
+
+/* 📝 Description */
+.product-description {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: auto;
+}
+
+/* 🎛️ Actions (Buttons) */
+.product-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+}
+
+/* 🔘 Buttons */
+.update-btn,
+.delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  color: #fff;
+}
+
+.update-btn {
+  background: #3498db;
+}
+
+.update-btn:hover {
+  background: #2980b9;
+}
+
+.delete-btn {
+  background: #e74c3c;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .product-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

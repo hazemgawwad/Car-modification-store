@@ -1,0 +1,80 @@
+/* Full Page Background */
+body {
+  background: #171b24; /* Dark theme background */
+  color: #dbe2ec;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main Container */
+.seller-home-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+.seller-home-title {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+/* Dashboard Grid */
+.seller-dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.dashboard-card {
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  background: white;
+  color: #dbe2ec;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Card Title */
+.dashboard-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #070707;
+}
+
+/* Card Description */
+.dashboard-card p {
+  color: #b0b8c5;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Links */
+.dashboard-link {
+  text-decoration: none;
+  color: #171b24;
+  background-color: #bec2c6;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.dashboard-link:hover {
+  background-color: #0b71dd;
+  color: #000000;
+  transform: translateY(-2px);
+}

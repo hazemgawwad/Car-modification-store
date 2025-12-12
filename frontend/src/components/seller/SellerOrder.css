@@ -1,0 +1,90 @@
+body {
+    background: #f7f8fa; /* Matches container */
+    color: #dbe2ec;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+/* General Styling */
+.seller-order-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 50px;
+  background: #ffffff;
+  color: #dbe2ec;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+p {
+  font-size: 18px;
+  margin: 10px 0;
+  color:black
+}
+
+strong {
+  color: #006bdd;
+}
+
+h3 {
+  margin-top: 20px;
+  font-size: 22px;
+  color: #006bdd;
+}
+
+/* Product List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #dee1e8;
+  margin: 5px 0;
+  border-radius: 5px;
+  color: #000000;
+}
+
+/* Select Dropdown */
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #006bdd;
+  background: #f0f3f9;
+  color: #000000;
+}
+
+/* Button Styling */
+.update-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  background-color: #006bdd;
+  color: #0d0e12;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.update-btn:hover {
+  background-color: #a3cc25;
+  transform: translateY(-2px);
+}
+
+.update-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
